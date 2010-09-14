@@ -1,5 +1,5 @@
 *Routes*
-map.filter 'locale'
+    map.filter 'locale'
 
 *application_controller.rb*
 <pre>
