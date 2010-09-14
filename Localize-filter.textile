@@ -42,7 +42,7 @@ end
 </code>
 </pre>
 
-*environment.rb
+*environment.rb*
 require "#{Rails.root}/lib/routing.rb"
 
 That's it. Now you have localized routes!!
