@@ -1,6 +1,8 @@
 *Routes*
 <pre>
+<code>
 map.filter 'locale'
+</code>
 </pre>
 
 *application_controller.rb*
