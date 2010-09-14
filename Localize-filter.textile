@@ -2,6 +2,7 @@
 map.filter 'locale'
 
 *application_controller.rb*
+<pre>
 <code> 
  before_filter :set_locale
  def set_locale
@@ -13,14 +14,14 @@ map.filter 'locale'
     { :locale => I18n.locale } 
   end
 </code>
+</pre>
 
 *RAILS_ROOT/lib/routing.rb*
+<pre>
 <code>
 require 'routing_filter/base'
 module RoutingFilter
   class Locale < Base
-    # remove the locale from the beginning of the path, pass the path
-    # to the given block and set it to the resulting params hash
     def around_recognize(path, env, &block)
       locale = nil
       path.sub! %r(^/([a-zA-Z]{2})(?=/|$)) do locale = $1; '' end
@@ -39,6 +40,7 @@ module RoutingFilter
   end
 end
 </code>
+</pre>
 
 *environment.rb
 require "#{Rails.root}/lib/routing.rb"
