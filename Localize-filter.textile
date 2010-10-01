@@ -23,9 +23,9 @@ map.filter 'locale'
 *RAILS_ROOT/lib/routing.rb*
 <pre>
 <code>
-require 'routing_filter/base'
+require 'routing_filter/filter'
 module RoutingFilter
-  class Locale < Base
+  class Locale < Filter 
     def around_recognize(path, env, &block)
       locale = nil
       path.sub! %r(^/([a-zA-Z]{2})(?=/|$)) do locale = $1; '' end
