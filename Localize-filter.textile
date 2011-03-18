@@ -4,7 +4,8 @@ map.filter 'locale'
 </code>
 
 *application_controller.rb*
-<code> 
+<pre> 
+<code>
  before_filter :set_locale
  def set_locale
     locale = params[:locale] || cookies[:locale]
@@ -15,8 +16,10 @@ map.filter 'locale'
     { :locale => I18n.locale } 
   end
 </code>
+</pre>
 
 *RAILS_ROOT/lib/routing.rb*
+<pre>
 <code>
 require 'routing_filter/filter'
 module RoutingFilter
@@ -39,6 +42,7 @@ module RoutingFilter
   end
 end
 </code>
+</pre>
 
 *environment.rb*
 <code>
