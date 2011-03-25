@@ -1,11 +1,10 @@
 *Routes*
-<code>
+```ruby
 map.filter 'locale'
-</code>
+```
 
 *application_controller.rb*
-<pre> 
-<code>
+```ruby
  before_filter :set_locale
  def set_locale
     locale = params[:locale] || cookies[:locale]
@@ -15,12 +14,10 @@ map.filter 'locale'
   def default_url_options(options={})
     { :locale => I18n.locale } 
   end
-</code>
-</pre>
+```
 
 *RAILS_ROOT/lib/routing.rb*
-<pre>
-<code>
+```ruby
 require 'routing_filter/filter'
 module RoutingFilter
   class Locale < Filter 
@@ -41,12 +38,10 @@ module RoutingFilter
     end
   end
 end
-</code>
-</pre>
+```
 
 *environment.rb*
-<code>
+```ruby
 require "#{Rails.root}/lib/routing.rb"
-</code>
-
-That's it. Now you have localized routes!!
+```
+That's it. Now you have localized routes!
