@@ -1,3 +1,7 @@
+**Note: This page is out of date.  It refers to Rails 2.x**
+Please use the instructions in the README for the localize filter.
+
+
 *Routes*
 ```ruby
 map.filter 'locale'
